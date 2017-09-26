@@ -21,5 +21,6 @@
 
 * 2017/09/26
   * Continuation of the implementation of a semaphore with `release` and `acquire` of multiple units.
+  * Implementation of a semaphore with a FIFO acquire ordering.
   * Implementation of a *manual reset event* synchroniser and the *execution delegation* technique.
-  * Implementation of a *readers-writers lock* with a fair scheduling policy.
+  * Implementation of a *readers-writers lock* with a fair scheduling policy, using the *execution delegation* technique.

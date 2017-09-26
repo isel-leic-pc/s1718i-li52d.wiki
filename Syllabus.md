@@ -18,3 +18,8 @@
   * Review of the core monitor methods and semantics, including mutual exclusion guarantees, interruptions, and `wait` wake-up conditions.
   * Adding timeout support for the simple semaphore synchroniser.
   * Implementation of a semaphore with `release` and `acquire` of multiple units.
+
+* 2017/09/26
+  * Continuation of the implementation of a semaphore with `release` and `acquire` of multiple units.
+  * Implementation of a *manual reset event* synchroniser and the *execution delegation* technique.
+  * Implementation of a *readers-writers lock* with a fair scheduling policy.
